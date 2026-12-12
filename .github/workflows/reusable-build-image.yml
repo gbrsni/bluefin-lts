@@ -353,7 +353,7 @@ jobs:
       - generate_matrix
       - build_push
     container:
-      image: quay.io/fedora/fedora:44@sha256:52740d9b1b9d04f1b325ef9625361b3260e992c84b1fe693365f6a188358e5ca
+      image: quay.io/fedora/fedora:44@sha256:b08ebb1314a1e7e7b5bd967eacba8d2958497a757d4ced79578ae78436d220ab
       options: --privileged --security-opt seccomp=unconfined
     permissions:
       contents: read
